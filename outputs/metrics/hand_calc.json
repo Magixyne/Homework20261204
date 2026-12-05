@@ -516,18 +516,18 @@
     {
       "tree_index": 0,
       "node_depth": 2,
-      "split_feature": NaN,
-      "threshold": NaN,
-      "split_gain": NaN,
+      "split_feature": null,
+      "threshold": null,
+      "split_gain": null,
       "value": -1.0460883663115335,
       "count": 4
     },
     {
       "tree_index": 0,
       "node_depth": 2,
-      "split_feature": NaN,
-      "threshold": NaN,
-      "split_gain": NaN,
+      "split_feature": null,
+      "threshold": null,
+      "split_gain": null,
       "value": -0.23160870632463676,
       "count": 2
     },
@@ -543,18 +543,18 @@
     {
       "tree_index": 1,
       "node_depth": 2,
-      "split_feature": NaN,
-      "threshold": NaN,
-      "split_gain": NaN,
+      "split_feature": null,
+      "threshold": null,
+      "split_gain": null,
       "value": -0.29383301841043397,
       "count": 4
     },
     {
       "tree_index": 1,
       "node_depth": 2,
-      "split_feature": NaN,
-      "threshold": NaN,
-      "split_gain": NaN,
+      "split_feature": null,
+      "threshold": null,
+      "split_gain": null,
       "value": 0.3734175960953327,
       "count": 2
     },
@@ -570,18 +570,18 @@
     {
       "tree_index": 2,
       "node_depth": 2,
-      "split_feature": NaN,
-      "threshold": NaN,
-      "split_gain": NaN,
+      "split_feature": null,
+      "threshold": null,
+      "split_gain": null,
       "value": -0.2503551480576945,
       "count": 4
     },
     {
       "tree_index": 2,
       "node_depth": 2,
-      "split_feature": NaN,
-      "threshold": NaN,
-      "split_gain": NaN,
+      "split_feature": null,
+      "threshold": null,
+      "split_gain": null,
       "value": 0.3102562366034599,
       "count": 2
     }

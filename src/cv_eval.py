@@ -4,6 +4,7 @@ import pandas as pd
 
 from .config import MET, MODEL_NAMES, MODELS, write_csv, write_json
 from .experiment import METRICS, evaluate_scores, folds, load_dataset, rule_score, score_models, split_at
+from .metrics import ranked_label_hits
 
 
 def cv_model_scores(df):
@@ -28,7 +29,7 @@ def cv_model_scores(df):
 def lift_curve(labels, scores):
     fraction = np.array([0.05, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5, 0.7, 1.0])
     seats = np.maximum(1, (len(labels) * fraction).astype(int))
-    hits = np.cumsum(labels[np.argsort(-scores)])[seats - 1]
+    hits = ranked_label_hits(labels, scores)[seats - 1]
     precision = hits / seats
     return pd.DataFrame(dict(top_fraction=fraction, precision_at_k=precision,
                              lift=precision / labels.mean(), recall_at_k=hits / labels.sum())).to_dict("records")
