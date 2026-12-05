@@ -1,0 +1,30 @@
+{
+  "n_rounds": 96,
+  "n_train": 881,
+  "n_test": 100,
+  "base_rate_test": 0.52,
+  "feature_list": [
+    "char_len",
+    "token_count",
+    "unique_token_ratio",
+    "char_diversity",
+    "punct_ratio",
+    "emoji_count",
+    "exclam_count",
+    "repeat_char_ratio",
+    "top_token_share",
+    "promo_hits",
+    "rebate_flag",
+    "induce_flag",
+    "generic_ratio",
+    "specificity",
+    "sentiment",
+    "same_shop_max_sim",
+    "same_shop_mean_sim",
+    "image_count",
+    "rating",
+    "order_minutes",
+    "order_hour",
+    "is_late_night"
+  ]
+}

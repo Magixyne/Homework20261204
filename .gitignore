@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.hypothesis/
+
+# LaTeX 中间文件
+report/*.aux
+report/*.log
+report/*.out
+report/*.toc
+report/*.synctex.gz
+report/missfont.log
+
+# 本地环境
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+
+# 本地运行状态（可按需重建）
+outputs/.run_all.json
+data/raw/parts/
+data/label_parts/label_[0-9][0-9].csv
+data/labeled/label_stats.json
+data/label_parts/manifest.json

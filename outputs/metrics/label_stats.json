@@ -1,0 +1,15 @@
+{
+  "raw_rows": 1000,
+  "api_labeled": 1000,
+  "kept_rows": 981,
+  "dropped_low_conf": 19,
+  "confidence_threshold": 0.75,
+  "positive_rate": 0.5188583078491336,
+  "mean_confidence": 0.9464525993883792,
+  "parallel_agreement": 0.9959225280326198,
+  "parallel_kappa": 0.991834696298146,
+  "rating_mean_by_label": {
+    "0": 4.237,
+    "1": 5.0
+  }
+}

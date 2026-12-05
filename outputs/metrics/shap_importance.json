@@ -1,0 +1,114 @@
+{
+  "mean_abs_shap": [
+    {
+      "feature": "char_len",
+      "zh": "字数",
+      "value": 1.6505538511257922
+    },
+    {
+      "feature": "specificity",
+      "zh": "菜品具体度",
+      "value": 0.5749737247418572
+    },
+    {
+      "feature": "promo_hits",
+      "zh": "促销词命中数",
+      "value": 0.49216547923364806
+    },
+    {
+      "feature": "rating",
+      "zh": "评分",
+      "value": 0.39241700903434773
+    },
+    {
+      "feature": "token_count",
+      "zh": "词数",
+      "value": 0.3080967735728536
+    },
+    {
+      "feature": "same_shop_mean_sim",
+      "zh": "同店平均相似度",
+      "value": 0.1820007071174433
+    },
+    {
+      "feature": "sentiment",
+      "zh": "情感得分",
+      "value": 0.128280427985176
+    },
+    {
+      "feature": "unique_token_ratio",
+      "zh": "词汇丰富度",
+      "value": 0.0898837014884934
+    },
+    {
+      "feature": "top_token_share",
+      "zh": "高频词占比",
+      "value": 0.07054561986190472
+    },
+    {
+      "feature": "induce_flag",
+      "zh": "利益诱导",
+      "value": 0.03189042488629203
+    },
+    {
+      "feature": "char_diversity",
+      "zh": "字符多样性",
+      "value": 0.031052971514264165
+    },
+    {
+      "feature": "generic_ratio",
+      "zh": "泛化夸赞比",
+      "value": 0.02237536023415703
+    },
+    {
+      "feature": "repeat_char_ratio",
+      "zh": "重复字符比",
+      "value": 0.01537643638050661
+    },
+    {
+      "feature": "order_minutes",
+      "zh": "配送时长",
+      "value": 0.003372545958958825
+    },
+    {
+      "feature": "punct_ratio",
+      "zh": "标点密度",
+      "value": 0.002695403743683948
+    },
+    {
+      "feature": "image_count",
+      "zh": "配图数",
+      "value": 0.0021206799726840335
+    },
+    {
+      "feature": "emoji_count",
+      "zh": "表情符号数",
+      "value": 0.0
+    },
+    {
+      "feature": "exclam_count",
+      "zh": "感叹号数",
+      "value": 0.0
+    },
+    {
+      "feature": "rebate_flag",
+      "zh": "显式返现",
+      "value": 0.0
+    },
+    {
+      "feature": "same_shop_max_sim",
+      "zh": "同店最大相似度",
+      "value": 0.0
+    },
+    {
+      "feature": "order_hour",
+      "zh": "下单小时",
+      "value": 0.0
+    },
+    {
+      "feature": "is_late_night",
+      "zh": "夜宵时段",
+      "value": 0.0
+    }
+  ]
+}

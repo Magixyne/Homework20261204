@@ -1,0 +1,341 @@
+{
+  "base_rate": 0.5188583078491336,
+  "models": {
+    "规则基线": [
+      {
+        "top_fraction": 0.05,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.0962671905697446
+      },
+      {
+        "top_fraction": 0.1,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.1925343811394892
+      },
+      {
+        "top_fraction": 0.15,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.2888015717092338
+      },
+      {
+        "top_fraction": 0.2,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.3850687622789784
+      },
+      {
+        "top_fraction": 0.3,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.5776031434184676
+      },
+      {
+        "top_fraction": 0.4,
+        "precision_at_k": 0.9744897959183674,
+        "lift": 1.8781424161020006,
+        "recall_at_k": 0.75049115913556
+      },
+      {
+        "top_fraction": 0.5,
+        "precision_at_k": 0.9714285714285714,
+        "lift": 1.8722424922817849,
+        "recall_at_k": 0.9351669941060904
+      },
+      {
+        "top_fraction": 0.7,
+        "precision_at_k": 0.7346938775510204,
+        "lift": 1.41598171685177,
+        "recall_at_k": 0.9901768172888016
+      },
+      {
+        "top_fraction": 1.0,
+        "precision_at_k": 0.5188583078491336,
+        "lift": 1.0,
+        "recall_at_k": 1.0
+      }
+    ],
+    "OC-SVM": [
+      {
+        "top_fraction": 0.05,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.0962671905697446
+      },
+      {
+        "top_fraction": 0.1,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.1925343811394892
+      },
+      {
+        "top_fraction": 0.15,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.2888015717092338
+      },
+      {
+        "top_fraction": 0.2,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.3850687622789784
+      },
+      {
+        "top_fraction": 0.3,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.5776031434184676
+      },
+      {
+        "top_fraction": 0.4,
+        "precision_at_k": 0.9846938775510204,
+        "lift": 1.897808828836053,
+        "recall_at_k": 0.7583497053045186
+      },
+      {
+        "top_fraction": 0.5,
+        "precision_at_k": 0.9612244897959183,
+        "lift": 1.8525760795477326,
+        "recall_at_k": 0.925343811394892
+      },
+      {
+        "top_fraction": 0.7,
+        "precision_at_k": 0.7419825072886297,
+        "lift": 1.4300291545189503,
+        "recall_at_k": 1.0
+      },
+      {
+        "top_fraction": 1.0,
+        "precision_at_k": 0.5188583078491336,
+        "lift": 1.0,
+        "recall_at_k": 1.0
+      }
+    ],
+    "Isolation Forest": [
+      {
+        "top_fraction": 0.05,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.0962671905697446
+      },
+      {
+        "top_fraction": 0.1,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.1925343811394892
+      },
+      {
+        "top_fraction": 0.15,
+        "precision_at_k": 0.9931972789115646,
+        "lift": 1.9141975061144298,
+        "recall_at_k": 0.2868369351669941
+      },
+      {
+        "top_fraction": 0.2,
+        "precision_at_k": 0.9948979591836735,
+        "lift": 1.9174752415701055,
+        "recall_at_k": 0.3831041257367387
+      },
+      {
+        "top_fraction": 0.3,
+        "precision_at_k": 0.9863945578231292,
+        "lift": 1.9010865642917283,
+        "recall_at_k": 0.5697445972495089
+      },
+      {
+        "top_fraction": 0.4,
+        "precision_at_k": 0.9744897959183674,
+        "lift": 1.8781424161020006,
+        "recall_at_k": 0.75049115913556
+      },
+      {
+        "top_fraction": 0.5,
+        "precision_at_k": 0.9693877551020408,
+        "lift": 1.8683092097349745,
+        "recall_at_k": 0.9332023575638507
+      },
+      {
+        "top_fraction": 0.7,
+        "precision_at_k": 0.7419825072886297,
+        "lift": 1.4300291545189503,
+        "recall_at_k": 1.0
+      },
+      {
+        "top_fraction": 1.0,
+        "precision_at_k": 0.5188583078491336,
+        "lift": 1.0,
+        "recall_at_k": 1.0
+      }
+    ],
+    "LightGBM": [
+      {
+        "top_fraction": 0.05,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.0962671905697446
+      },
+      {
+        "top_fraction": 0.1,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.1925343811394892
+      },
+      {
+        "top_fraction": 0.15,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.2888015717092338
+      },
+      {
+        "top_fraction": 0.2,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.3850687622789784
+      },
+      {
+        "top_fraction": 0.3,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.5776031434184676
+      },
+      {
+        "top_fraction": 0.4,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.7701375245579568
+      },
+      {
+        "top_fraction": 0.5,
+        "precision_at_k": 0.9959183673469387,
+        "lift": 1.9194418828435105,
+        "recall_at_k": 0.9587426326129665
+      },
+      {
+        "top_fraction": 0.7,
+        "precision_at_k": 0.7419825072886297,
+        "lift": 1.4300291545189503,
+        "recall_at_k": 1.0
+      },
+      {
+        "top_fraction": 1.0,
+        "precision_at_k": 0.5188583078491336,
+        "lift": 1.0,
+        "recall_at_k": 1.0
+      }
+    ],
+    "LightGBM+规则融合": [
+      {
+        "top_fraction": 0.05,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.0962671905697446
+      },
+      {
+        "top_fraction": 0.1,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.1925343811394892
+      },
+      {
+        "top_fraction": 0.15,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.2888015717092338
+      },
+      {
+        "top_fraction": 0.2,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.3850687622789784
+      },
+      {
+        "top_fraction": 0.3,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.5776031434184676
+      },
+      {
+        "top_fraction": 0.4,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.7701375245579568
+      },
+      {
+        "top_fraction": 0.5,
+        "precision_at_k": 0.9959183673469387,
+        "lift": 1.9194418828435105,
+        "recall_at_k": 0.9587426326129665
+      },
+      {
+        "top_fraction": 0.7,
+        "precision_at_k": 0.7419825072886297,
+        "lift": 1.4300291545189503,
+        "recall_at_k": 1.0
+      },
+      {
+        "top_fraction": 1.0,
+        "precision_at_k": 0.5188583078491336,
+        "lift": 1.0,
+        "recall_at_k": 1.0
+      }
+    ],
+    "LightGBM+返现兜底": [
+      {
+        "top_fraction": 0.05,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.0962671905697446
+      },
+      {
+        "top_fraction": 0.1,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.1925343811394892
+      },
+      {
+        "top_fraction": 0.15,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.2888015717092338
+      },
+      {
+        "top_fraction": 0.2,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.3850687622789784
+      },
+      {
+        "top_fraction": 0.3,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.5776031434184676
+      },
+      {
+        "top_fraction": 0.4,
+        "precision_at_k": 1.0,
+        "lift": 1.9273084479371316,
+        "recall_at_k": 0.7701375245579568
+      },
+      {
+        "top_fraction": 0.5,
+        "precision_at_k": 0.9959183673469387,
+        "lift": 1.9194418828435105,
+        "recall_at_k": 0.9587426326129665
+      },
+      {
+        "top_fraction": 0.7,
+        "precision_at_k": 0.7419825072886297,
+        "lift": 1.4300291545189503,
+        "recall_at_k": 1.0
+      },
+      {
+        "top_fraction": 1.0,
+        "precision_at_k": 0.5188583078491336,
+        "lift": 1.0,
+        "recall_at_k": 1.0
+      }
+    ]
+  }
+}
