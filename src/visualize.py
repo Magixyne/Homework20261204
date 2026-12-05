@@ -15,7 +15,7 @@ from .config import (
     CONF_THRESHOLD, FEATURES, FEATURE_ZH, FIG, LABELED, MET, MODEL_NAMES,
     MODELS, PREDICTION_COLUMNS, RANDOM_STATE,
 )
-from .metrics import confusion_counts
+from .metrics import confusion_counts, ranked_label_hits
 
 plt.switch_backend("Agg")
 plt.style.use("seaborn-v0_8-whitegrid")
@@ -216,7 +216,7 @@ def fig_confusion(pred=None, comparison=None) -> None:
 def _review_budget(oof):
     y = oof["y"]
     seats = max(1, len(y) // 5)
-    caught = [int(y[np.argsort(-oof[name])[:seats]].sum()) for name in MODEL_NAMES]
+    caught = [int(ranked_label_hits(y, oof[name])[seats - 1]) for name in MODEL_NAMES]
     return seats, caught, seats * y.mean()
 
 

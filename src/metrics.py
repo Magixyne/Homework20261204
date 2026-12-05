@@ -18,6 +18,11 @@ def confusion_counts(y, scores, threshold):
     return np.bincount(2 * (y == 1) + (scores >= threshold), minlength=4)
 
 
+def ranked_label_hits(labels, scores):
+    """累加各排名前缀的命中数，同分时保留输入顺序。"""
+    return np.cumsum(labels[np.argsort(-scores, kind="stable")])
+
+
 def binary_metrics(y_true: np.ndarray, scores: np.ndarray, thr: float) -> dict:
     tn, fp, fn, tp = map(int, confusion_counts(y_true, scores, thr))
     both_classes = 0 < tp + fn < len(y_true)

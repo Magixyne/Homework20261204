@@ -188,6 +188,10 @@ def test_native_leaves_store_base_score_once_and_reconstruct_each_round(monkeypa
     assert result.keys() == baseline.keys()
     assert result["rounds"] == baseline["rounds"]
     assert result["isolation_forest"] == baseline["isolation_forest"]
+    for report in (result, baseline):
+        for node in report["lightgbm_tree_dump"]:
+            if node["node_depth"] == 2:
+                assert node["split_feature"] is node["threshold"] is node["split_gain"] is None
     assert result["base_rate"] == float(Fraction(1, 3))
     assert result["rounds"][0]["chosen"]["gain_lightgbm"] == round(float(Fraction(480, 221)), 6)
     base = math.log(0.5)
@@ -249,7 +253,8 @@ def test_isolation_tree_nesting_routes_every_point_to_exactly_one_leaf_per_tree(
 def test_ops_budget_precision_and_random_expectation_share_actual_review_count(labels):
     size = len(labels)
     seats = max(1, size // 5)
-    scores = [np.roll(np.arange(size), i) for i in range(len(MODEL_NAMES))]
+    tiers = np.arange(size) % max(1, size // 3)
+    scores = [np.roll(tiers, i) for i in range(len(MODEL_NAMES))]
     oof = {"y": np.array(labels), **dict(zip(MODEL_NAMES, scores))}
     actual_seats, caught, expected_random = visualize._review_budget(oof)
     assert actual_seats == seats

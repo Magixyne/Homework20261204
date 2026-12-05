@@ -133,6 +133,8 @@ def main():
     raw = booster.predict(X, raw_score=True, num_threads=1)
     prob = booster.predict(X, num_threads=1)
     columns = ["tree_index", "node_depth", "split_feature", "threshold", "split_gain", "value", "count"]
+    tree_nodes = booster.trees_to_dataframe()[columns]
+    tree_dump = tree_nodes.astype(object).where(tree_nodes.notna(), None).to_dict("records")
 
     model = IsolationForest(n_estimators=200, max_samples=len(X), random_state=7).fit(X)
     scores = -model.score_samples(X)
@@ -147,7 +149,7 @@ def main():
         final_score=rounds[-1]["F_after"], final_prob=rounds[-1]["p_after"],
         lightgbm_raw=_rounded(raw), lightgbm_prob=_rounded(prob),
         max_abs_diff_raw=float(np.max(np.abs(F - raw))),
-        lightgbm_tree_dump=booster.trees_to_dataframe()[columns].to_dict("records"),
+        lightgbm_tree_dump=tree_dump,
         isolation_forest=forest,
     )
     write_json(MET / "hand_calc.json", result)

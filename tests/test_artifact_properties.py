@@ -57,7 +57,7 @@ def test_oof_lift_uses_aligned_prefixes_and_one_label_per_row():
         for name in MODEL_NAMES:
             scores = data[name]
             assert len(scores) == len(y) and np.isfinite(scores).all()
-            order = np.argsort(-scores)
+            order = sorted(range(len(scores)), key=scores.__getitem__, reverse=True)
             previous = 0
             for row in lift['models'][name]:
                 k = max(1, int(len(y) * row['top_fraction']))
